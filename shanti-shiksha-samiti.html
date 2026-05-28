@@ -1,0 +1,1432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shanti Shiksha Samiti — Lighting the Path for Every Child</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --saffron: #E8731A;
+    --saffron-light: #F5A44A;
+    --saffron-pale: #FDF3E7;
+    --green-deep: #1A4A2E;
+    --green-mid: #2D6B45;
+    --green-pale: #EAF3EC;
+    --cream: #FAF6F0;
+    --terracotta: #C1502A;
+    --terracotta-pale: #F9EDE8;
+    --text-dark: #1C1410;
+    --text-mid: #4A3728;
+    --text-muted: #8A7060;
+    --gold: #C8960C;
+    --gold-light: #F0D060;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Jost', sans-serif;
+    font-weight: 400;
+    color: var(--text-dark);
+    background: var(--cream);
+    line-height: 1.7;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(250, 246, 240, 0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(200, 150, 12, 0.2);
+    padding: 0 2rem;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 64px;
+  }
+
+  .nav-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    color: var(--green-deep);
+    letter-spacing: 0.01em;
+  }
+
+  .nav-brand span {
+    color: var(--saffron);
+  }
+
+  .nav-links {
+    display: flex; gap: 2rem; list-style: none;
+  }
+
+  .nav-links a {
+    text-decoration: none;
+    font-size: 0.82rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-mid);
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--saffron); }
+
+  .nav-donate {
+    background: var(--saffron);
+    color: white !important;
+    padding: 0.4rem 1.2rem !important;
+    border-radius: 2px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.1em !important;
+    font-size: 0.78rem !important;
+    transition: background 0.2s !important;
+  }
+
+  .nav-donate:hover { background: var(--terracotta) !important; color: white !important; }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center;
+    padding: 8rem 2rem 4rem;
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(ellipse at 20% 50%, rgba(232, 115, 26, 0.08) 0%, transparent 60%),
+      radial-gradient(ellipse at 80% 30%, rgba(26, 74, 46, 0.06) 0%, transparent 60%),
+      var(--cream);
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+    background-image:
+      radial-gradient(circle at 1px 1px, rgba(200, 150, 12, 0.12) 1px, transparent 0);
+    background-size: 40px 40px;
+    pointer-events: none;
+  }
+
+  .hero-ornament {
+    font-size: 2.5rem;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.3em;
+    opacity: 0.7;
+  }
+
+  .hero-eyebrow {
+    font-family: 'Jost', sans-serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--saffron);
+    font-weight: 500;
+    margin-bottom: 1.2rem;
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--green-deep);
+    max-width: 14ch;
+    margin: 0 auto 1rem;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--saffron);
+  }
+
+  .hero-hindi {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    color: var(--text-muted);
+    font-style: italic;
+    margin-bottom: 1.8rem;
+    letter-spacing: 0.02em;
+  }
+
+  .hero-sub {
+    max-width: 52ch;
+    font-size: 1.05rem;
+    color: var(--text-mid);
+    line-height: 1.75;
+    margin: 0 auto 3rem;
+  }
+
+  .hero-buttons {
+    display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    background: var(--saffron);
+    color: white;
+    padding: 0.9rem 2.5rem;
+    border: none; border-radius: 2px;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.25s;
+    font-weight: 500;
+  }
+
+  .btn-primary:hover { background: var(--terracotta); transform: translateY(-1px); }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--green-deep);
+    padding: 0.9rem 2.5rem;
+    border: 1.5px solid var(--green-mid);
+    border-radius: 2px;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.25s;
+    font-weight: 500;
+  }
+
+  .btn-secondary:hover { background: var(--green-pale); transform: translateY(-1px); }
+
+  .hero-stats {
+    display: flex; gap: 3rem; justify-content: center; flex-wrap: wrap;
+    margin-top: 5rem;
+    padding-top: 3rem;
+    border-top: 1px solid rgba(200, 150, 12, 0.25);
+    width: 100%; max-width: 700px;
+  }
+
+  .hero-stat { text-align: center; }
+
+  .hero-stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: var(--saffron);
+    font-weight: 600;
+    display: block;
+  }
+
+  .hero-stat-label {
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-top: 0.2rem;
+  }
+
+  /* ── SECTION BASE ── */
+  section { padding: 7rem 2rem; }
+
+  .container { max-width: 1080px; margin: 0 auto; }
+
+  .section-label {
+    font-size: 0.72rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--saffron);
+    font-weight: 500;
+    margin-bottom: 0.8rem;
+    display: block;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.2;
+    color: var(--green-deep);
+    margin-bottom: 1.5rem;
+  }
+
+  .section-title em { font-style: italic; color: var(--saffron); }
+
+  .divider {
+    width: 60px; height: 3px;
+    background: linear-gradient(to right, var(--saffron), var(--gold));
+    margin: 1.5rem 0 2.5rem;
+    border-radius: 2px;
+  }
+
+  /* ── ABOUT US ── */
+  #about {
+    background: var(--green-deep);
+    color: white;
+  }
+
+  #about .section-title { color: var(--gold-light); }
+  #about .section-label { color: var(--saffron-light); }
+  #about .divider { background: linear-gradient(to right, var(--gold-light), var(--saffron-light)); }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: start;
+    margin-top: 1rem;
+  }
+
+  .about-text p {
+    color: rgba(255,255,255,0.82);
+    font-size: 1.05rem;
+    line-height: 1.85;
+    margin-bottom: 1.5rem;
+  }
+
+  .about-text strong { color: var(--gold-light); font-weight: 500; }
+
+  .mission-cards {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem;
+  }
+
+  .mission-card {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(200, 150, 12, 0.2);
+    border-radius: 4px;
+    padding: 1.4rem;
+  }
+
+  .mission-card-icon {
+    font-size: 1.6rem;
+    margin-bottom: 0.7rem;
+    display: block;
+  }
+
+  .mission-card h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    color: var(--gold-light);
+    margin-bottom: 0.5rem;
+  }
+
+  .mission-card p {
+    font-size: 0.85rem;
+    color: rgba(255,255,255,0.65);
+    line-height: 1.65;
+    margin: 0 !important;
+  }
+
+  /* ── FOUNDER ── */
+  #founder { background: var(--cream); }
+
+  .founder-layout {
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+
+  .founder-portrait {
+    position: sticky; top: 100px;
+  }
+
+  .founder-portrait-frame {
+    background: var(--terracotta-pale);
+    border: 2px solid rgba(193, 80, 42, 0.15);
+    border-radius: 4px;
+    padding: 2rem;
+    text-align: center;
+  }
+
+  .founder-initials {
+    width: 120px; height: 120px;
+    border-radius: 50%;
+    background: var(--green-deep);
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 1.5rem;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: var(--gold-light);
+    font-weight: 600;
+    letter-spacing: 0.05em;
+  }
+
+  .founder-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--green-deep);
+    font-weight: 700;
+  }
+
+  .founder-dates {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    letter-spacing: 0.1em;
+    margin-top: 0.3rem;
+  }
+
+  .founder-quote {
+    margin-top: 1.5rem;
+    padding: 1.2rem;
+    background: var(--saffron-pale);
+    border-left: 3px solid var(--saffron);
+    border-radius: 0 4px 4px 0;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.05rem;
+    color: var(--text-mid);
+    line-height: 1.65;
+  }
+
+  .founder-story { }
+
+  .timeline {
+    position: relative;
+    padding-left: 2.5rem;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute; left: 0; top: 8px; bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--saffron), rgba(232, 115, 26, 0.1));
+  }
+
+  .timeline-item {
+    position: relative;
+    margin-bottom: 2.5rem;
+  }
+
+  .timeline-dot {
+    position: absolute;
+    left: -2.95rem; top: 6px;
+    width: 14px; height: 14px;
+    border-radius: 50%;
+    background: var(--saffron);
+    border: 2px solid var(--cream);
+    box-shadow: 0 0 0 2px var(--saffron);
+  }
+
+  .timeline-period {
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--saffron);
+    font-weight: 500;
+    margin-bottom: 0.3rem;
+  }
+
+  .timeline-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    color: var(--green-deep);
+    margin-bottom: 0.4rem;
+  }
+
+  .timeline-item p {
+    font-size: 0.95rem;
+    color: var(--text-mid);
+    line-height: 1.75;
+  }
+
+  /* ── URGENT NEED ── */
+  #need {
+    background: var(--saffron);
+    padding: 5rem 2rem;
+  }
+
+  .need-inner {
+    max-width: 800px; margin: 0 auto; text-align: center;
+  }
+
+  #need .section-label {
+    color: rgba(255,255,255,0.75);
+  }
+
+  #need .section-title {
+    color: white;
+    margin-bottom: 1.2rem;
+  }
+
+  .need-text {
+    font-size: 1.1rem;
+    color: rgba(255,255,255,0.88);
+    line-height: 1.8;
+    max-width: 60ch;
+    margin: 0 auto 3rem;
+  }
+
+  .need-text strong { color: white; font-weight: 600; }
+
+  .impact-row {
+    display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;
+    margin-bottom: 3rem;
+  }
+
+  .impact-item {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 4px;
+    padding: 1.5rem 2rem;
+    text-align: center;
+    min-width: 160px;
+  }
+
+  .impact-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: white;
+    display: block;
+  }
+
+  .impact-label {
+    font-size: 0.78rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.8);
+    margin-top: 0.3rem;
+  }
+
+  .donate-box {
+    background: white;
+    border-radius: 6px;
+    padding: 3rem;
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+  }
+
+  .donate-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--green-deep);
+    margin-bottom: 0.5rem;
+  }
+
+  .donate-box p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+    line-height: 1.65;
+  }
+
+  .amount-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .amount-btn {
+    padding: 0.75rem;
+    border: 1.5px solid rgba(26, 74, 46, 0.25);
+    border-radius: 4px;
+    background: transparent;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.9rem;
+    color: var(--green-deep);
+    cursor: pointer;
+    transition: all 0.2s;
+    font-weight: 500;
+    text-align: center;
+  }
+
+  .amount-btn:hover, .amount-btn.active {
+    background: var(--green-pale);
+    border-color: var(--green-mid);
+    color: var(--green-deep);
+  }
+
+  .donate-note {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    text-align: center;
+    margin-top: 1rem;
+    line-height: 1.6;
+  }
+
+  .donate-note a { color: var(--saffron); }
+
+  /* ── ACTIVITIES ── */
+  #activities { background: var(--green-pale); }
+
+  .activities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .activity-card {
+    background: white;
+    border-radius: 4px;
+    border: 1px solid rgba(26, 74, 46, 0.1);
+    overflow: hidden;
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+
+  .activity-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px rgba(26, 74, 46, 0.1);
+  }
+
+  .activity-img {
+    height: 10px;
+    background: var(--green-mid);
+  }
+
+  .activity-img.saffron { background: var(--saffron); }
+  .activity-img.gold { background: var(--gold); }
+  .activity-img.terracotta { background: var(--terracotta); }
+  .activity-img.teal { background: #1A6B5A; }
+  .activity-img.deep { background: var(--green-deep); }
+
+  .activity-body { padding: 1.5rem; }
+
+  .activity-icon {
+    font-size: 2rem;
+    margin-bottom: 0.8rem;
+    display: block;
+  }
+
+  .activity-card h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.05rem;
+    color: var(--green-deep);
+    margin-bottom: 0.5rem;
+  }
+
+  .activity-card p {
+    font-size: 0.88rem;
+    color: var(--text-mid);
+    line-height: 1.7;
+  }
+
+  /* ── MEMORIES ── */
+  #memories { background: var(--cream); }
+
+  .memories-intro {
+    max-width: 60ch;
+    font-size: 1.05rem;
+    color: var(--text-mid);
+    line-height: 1.8;
+    margin-bottom: 3rem;
+  }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto auto;
+    gap: 1rem;
+  }
+
+  .gallery-placeholder {
+    border-radius: 4px;
+    background: var(--terracotta-pale);
+    border: 2px dashed rgba(193, 80, 42, 0.3);
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    padding: 2rem 1rem;
+    text-align: center;
+    min-height: 180px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+
+  .gallery-placeholder:hover { background: rgba(193, 80, 42, 0.08); }
+  .gallery-placeholder:first-child { grid-column: span 2; grid-row: span 2; min-height: 300px; }
+
+  .gallery-icon { font-size: 2rem; margin-bottom: 0.5rem; opacity: 0.5; }
+
+  .gallery-placeholder p {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+
+  .memories-note {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background: var(--saffron-pale);
+    border-left: 3px solid var(--saffron);
+    border-radius: 0 4px 4px 0;
+    font-size: 0.9rem;
+    color: var(--text-mid);
+    line-height: 1.7;
+  }
+
+  /* ── ACKNOWLEDGEMENT ── */
+  #acknowledgement {
+    background: var(--green-deep);
+    padding: 5rem 2rem;
+  }
+
+  .ack-inner { max-width: 700px; margin: 0 auto; text-align: center; }
+
+  #acknowledgement .section-title { color: var(--gold-light); margin-bottom: 1rem; }
+  #acknowledgement .section-label { color: var(--saffron-light); }
+  #acknowledgement .divider { margin: 1.5rem auto 2.5rem; }
+
+  .ack-text {
+    font-size: 1rem;
+    color: rgba(255,255,255,0.8);
+    line-height: 1.85;
+  }
+
+  .ack-text strong { color: var(--gold-light); font-weight: 500; }
+
+  /* ── CONTACT ── */
+  #contact { background: var(--cream); }
+
+  .contact-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start;
+  }
+
+  .contact-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: var(--green-deep);
+    margin-bottom: 1rem;
+  }
+
+  .contact-info p {
+    font-size: 0.95rem;
+    color: var(--text-mid);
+    line-height: 1.75;
+    margin-bottom: 1rem;
+  }
+
+  .contact-detail {
+    display: flex; align-items: flex-start; gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  .contact-detail-icon {
+    width: 36px; height: 36px;
+    background: var(--saffron-pale);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+    margin-top: 0.1rem;
+  }
+
+  .contact-detail-text {
+    font-size: 0.9rem;
+    color: var(--text-mid);
+    line-height: 1.65;
+  }
+
+  .contact-detail-text strong {
+    color: var(--text-dark);
+    font-weight: 500;
+    display: block;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.1rem;
+  }
+
+  /* FORM */
+  .contact-form { }
+
+  .form-group { margin-bottom: 1.2rem; }
+
+  .form-group label {
+    display: block;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 0.4rem;
+    font-weight: 500;
+  }
+
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1.5px solid rgba(26, 74, 46, 0.2);
+    border-radius: 3px;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.95rem;
+    color: var(--text-dark);
+    background: white;
+    transition: border-color 0.2s;
+    appearance: none;
+  }
+
+  .form-group input:focus,
+  .form-group textarea:focus,
+  .form-group select:focus {
+    outline: none;
+    border-color: var(--saffron);
+  }
+
+  .form-group textarea { min-height: 120px; resize: vertical; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--text-dark);
+    padding: 3rem 2rem;
+    text-align: center;
+  }
+
+  .footer-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: var(--gold-light);
+    margin-bottom: 0.5rem;
+  }
+
+  .footer-brand span { color: var(--saffron-light); }
+
+  .footer-tagline {
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 0.1em;
+    margin-bottom: 2rem;
+    font-style: italic;
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  .footer-links {
+    display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap;
+    margin-bottom: 2rem;
+    list-style: none;
+  }
+
+  .footer-links a {
+    text-decoration: none;
+    font-size: 0.78rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.45);
+    transition: color 0.2s;
+  }
+
+  .footer-links a:hover { color: var(--saffron-light); }
+
+  .footer-copy {
+    font-size: 0.78rem;
+    color: rgba(255,255,255,0.25);
+    line-height: 1.6;
+  }
+
+  .footer-copy a {
+    color: rgba(255,255,255,0.4);
+    text-decoration: none;
+  }
+
+  /* ── REGISTRATION BADGE ── */
+  .reg-badge {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    background: var(--green-pale);
+    border: 1px solid rgba(26, 74, 46, 0.2);
+    border-radius: 100px;
+    padding: 0.35rem 1rem;
+    font-size: 0.75rem;
+    color: var(--green-mid);
+    letter-spacing: 0.05em;
+    margin-bottom: 3rem;
+  }
+
+  .reg-dot {
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--green-mid);
+  }
+
+  /* ── FACEBOOK LINKS ── */
+  .social-links {
+    display: flex; gap: 1rem; margin-top: 1.5rem; flex-wrap: wrap;
+  }
+
+  .social-link {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    text-decoration: none;
+    font-size: 0.83rem;
+    color: #1877F2;
+    font-weight: 500;
+    transition: opacity 0.2s;
+  }
+
+  .social-link:hover { opacity: 0.75; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .about-grid, .founder-layout, .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+    .founder-portrait { position: static; }
+    .activities-grid { grid-template-columns: 1fr 1fr; }
+    .gallery-grid { grid-template-columns: 1fr 1fr; }
+    .gallery-placeholder:first-child { grid-column: span 2; }
+    .mission-cards { grid-template-columns: 1fr; }
+    .nav-links { display: none; }
+  }
+
+  @media (max-width: 600px) {
+    .activities-grid, .gallery-grid { grid-template-columns: 1fr; }
+    .gallery-placeholder:first-child { grid-column: span 1; }
+    .amount-grid { grid-template-columns: repeat(2, 1fr); }
+    .hero-stats { gap: 1.5rem; }
+    .impact-row { flex-direction: column; align-items: center; }
+    section { padding: 5rem 1.25rem; }
+    .donate-box { padding: 2rem 1.25rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">Shanti <span>Shiksha</span> Samiti</div>
+  <ul class="nav-links">
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#founder">Our Founder</a></li>
+    <li><a href="#activities">Our Work</a></li>
+    <li><a href="#memories">History</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#need" class="nav-donate">Donate</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-ornament">✦ ✦ ✦</div>
+  <p class="hero-eyebrow">Awagarh, Uttar Pradesh, India — Est. 1997</p>
+  <h1>Lighting the path for <em>every child</em></h1>
+  <p class="hero-hindi">शान्ति शिक्षा समिति</p>
+  <p class="hero-sub">
+    Founded by Mr. Samuel S. Masih at the age of 79, Shanti Shiksha Samiti has been providing 
+    free primary education to underprivileged children in rural Uttar Pradesh since 1997. 
+    Today, we need your help to keep that light burning.
+  </p>
+  <div class="hero-buttons">
+    <a href="#need" class="btn-primary">Donate Now</a>
+    <a href="#founder" class="btn-secondary">Our Story</a>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <span class="hero-stat-num">1997</span>
+      <span class="hero-stat-label">Year Founded</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">27+</span>
+      <span class="hero-stat-label">Years of Service</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">∞</span>
+      <span class="hero-stat-label">Children Helped</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">100%</span>
+      <span class="hero-stat-label">Grassroots Run</span>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT US -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text">
+        <span class="section-label">About Us</span>
+        <h2 class="section-title">Education is the greatest gift we can give a child</h2>
+        <div class="divider"></div>
+        <p>
+          <strong>Shanti Shiksha Samiti</strong> (Shanti Education Society) is a registered non-profit organisation 
+          based in Awagarh, Tehsil and District Etah, Uttar Pradesh. Our area of operation covers 
+          the entire state of Uttar Pradesh.
+        </p>
+        <p>
+          Our school, <strong>Shanti Prathmik Vidyalaya</strong> (Shanti Primary School), operates under the 
+          <strong>Shantikunj Ashram Trust</strong> — the property purchased and developed by our founder 
+          Mr. Samuel S. Masih close to his home village of Gehrana.
+        </p>
+        <p>
+          We believe every child, regardless of their economic background, deserves access to 
+          quality education. Our programmes serve workers, labourers, and families in rural 
+          areas who would otherwise have no access to schooling.
+        </p>
+        <div class="social-links">
+          <a href="https://www.facebook.com/share/1CMVpSWyfV/" target="_blank" class="social-link">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#1877F2"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07z"/></svg>
+            School Photos
+          </a>
+          <a href="https://www.facebook.com/share/1D8t8wyKPv/" target="_blank" class="social-link">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#1877F2"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07z"/></svg>
+            More Updates
+          </a>
+        </div>
+        <div class="reg-badge" style="margin-top: 2rem; margin-bottom: 0;">
+          <div class="reg-dot"></div>
+          Registered: Village &amp; Post Awagarh, Tehsil &amp; District Etah, U.P.
+        </div>
+      </div>
+      <div>
+        <div class="mission-cards">
+          <div class="mission-card">
+            <span class="mission-card-icon">📚</span>
+            <h4>Free Education</h4>
+            <p>Primary through higher education, vocational training and professional development for all children.</p>
+          </div>
+          <div class="mission-card">
+            <span class="mission-card-icon">👩‍👧</span>
+            <h4>Women &amp; Child Welfare</h4>
+            <p>Supporting mothers, pregnant women, and children through health camps and awareness programmes.</p>
+          </div>
+          <div class="mission-card">
+            <span class="mission-card-icon">🌱</span>
+            <h4>Social Development</h4>
+            <p>Upliftment of workers, labourers and rural families — libraries, night shelters, old age homes.</p>
+          </div>
+          <div class="mission-card">
+            <span class="mission-card-icon">🤝</span>
+            <h4>Community Outreach</h4>
+            <p>Health check-up camps, de-addiction drives, eye care, cultural programmes and sports competitions.</p>
+          </div>
+          <div class="mission-card">
+            <span class="mission-card-icon">🏫</span>
+            <h4>Youth Development</h4>
+            <p>Building national unity, community goodwill, and values-based leadership among young people.</p>
+          </div>
+          <div class="mission-card">
+            <span class="mission-card-icon">⚖️</span>
+            <h4>Consumer Awareness</h4>
+            <p>Free legal advice and education about citizens' rights under the Consumer Protection Act.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDER -->
+<section id="founder">
+  <div class="container">
+    <span class="section-label">About the Founder</span>
+    <h2 class="section-title">A life of service — Mr. Samuel S. Masih</h2>
+    <div class="divider"></div>
+
+    <div class="founder-layout">
+      <div class="founder-portrait">
+        <div class="founder-portrait-frame">
+          <div class="founder-initials">SSM</div>
+          <p class="founder-name">Mr. Samuel S. Masih</p>
+          <p class="founder-dates">c. 1919 – 2007  ·  Age 88</p>
+          <div class="founder-quote">
+            "He began this school at the age of 79 and gave everything he had 
+            until the very end — a man whose life was spent in service to others."
+          </div>
+        </div>
+      </div>
+
+      <div class="founder-story">
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <p class="timeline-period">Early Life — Gehrana, U.P.</p>
+            <h3>Humble beginnings &amp; exceptional determination</h3>
+            <p>
+              Samuel S. Masih was born in Gehrana village, Uttar Pradesh. He completed his 
+              early education at Mission School, Etah, and went on to achieve his matriculation 
+              under extremely difficult circumstances — losing his mother Moola Devi when she 
+              was in her 30s, leaving him as an infant child. Despite hardship, he pressed forward.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <p class="timeline-period">Young Adulthood</p>
+            <h3>Duty, family, and public service</h3>
+            <p>
+              Circumstances required him to marry young, and his devoted wife Pyari — whose 
+              name literally means "the beloved one" — cared for his younger brothers and 
+              sisters as though she were their own mother. He went on to serve in the office 
+              of the Raja of Awagarh (His Highness Raja Suryapal) as a "Peshkar" (administrator). 
+              After Indian Independence, he was absorbed into the Defence Ministry of the 
+              Government of India.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <p class="timeline-period">Career — Kanpur, U.P.</p>
+            <h3>Military Engineering Services, Ordnance Factory</h3>
+            <p>
+              He moved with his family of six or seven children to Kanpur, where he worked 
+              at the Ordnance Factory — a facility manufacturing tanks, grenades, and military 
+              artillery for the Indian Army. He served in the Military Engineering Services (MES) 
+              for nearly 30 years. After this distinguished service in Kanpur, he was transferred 
+              to Bombay (now Mumbai).
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <p class="timeline-period">1980 — Retirement, Mumbai</p>
+            <h3>A career of national dedication comes to a close</h3>
+            <p>
+              Samuel Masih served in Mumbai until his retirement in 1980, completing a 
+              career that spanned more than three decades in service of the Indian nation — 
+              from royal administration to defence manufacturing.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <p class="timeline-period">1997 — Awagarh, U.P.</p>
+            <h3>A new calling at the age of 79</h3>
+            <p>
+              In 1997, he returned to Awagarh — close to his beloved home village of Gehrana — 
+              and purchased the property now known as <strong>Shantikunj Ashram</strong>. 
+              There, at the remarkable age of 79, he founded <strong>Shanti Prathmik Vidyalaya</strong> 
+              (Shanti Primary School) under the Shantikunj Ashram Trust, providing free 
+              education to children who would otherwise have none.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot" style="background: var(--green-deep); box-shadow: 0 0 0 2px var(--green-deep);"></div>
+            <p class="timeline-period">2007 — His Legacy Endures</p>
+            <h3>A life of 88 years, fully given</h3>
+            <p>
+              Samuel S. Masih continued his work at the school until he passed away 
+              unexpectedly in 2007 at the age of 88. He worked without rest until the end. 
+              His family has taken over the school in his honour, determined to continue 
+              the mission he gave his final years to build.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- URGENT NEED -->
+<section id="need">
+  <div class="need-inner">
+    <span class="section-label">Urgent Appeal</span>
+    <h2 class="section-title">These children need <em>your</em> help today</h2>
+    <p class="need-text">
+      Our school is in <strong>desperate need of funds</strong>. The children of Shanti Prathmik 
+      Vidyalaya rely on us entirely for their education. Without financial support, 
+      we cannot cover the basic tuition costs that keep their schooling alive. 
+      Every donation — no matter how small — goes directly to a child's future.
+    </p>
+    <div class="impact-row">
+      <div class="impact-item">
+        <span class="impact-num">₹500</span>
+        <span class="impact-label">1 child, 1 month</span>
+      </div>
+      <div class="impact-item">
+        <span class="impact-num">₹2,500</span>
+        <span class="impact-label">1 child, school term</span>
+      </div>
+      <div class="impact-item">
+        <span class="impact-num">₹6,000</span>
+        <span class="impact-label">1 child, full year</span>
+      </div>
+    </div>
+
+    <div class="donate-box">
+      <h3>Make a Donation</h3>
+      <p>Choose an amount or enter your own. All funds go directly to children's tuition and educational materials at Shanti Prathmik Vidyalaya, Awagarh.</p>
+      <div class="amount-grid">
+        <button class="amount-btn" onclick="selectAmount(this, '₹500')">₹500</button>
+        <button class="amount-btn active" onclick="selectAmount(this, '₹1,000')">₹1,000</button>
+        <button class="amount-btn" onclick="selectAmount(this, '₹2,500')">₹2,500</button>
+        <button class="amount-btn" onclick="selectAmount(this, 'Custom')">Custom</button>
+      </div>
+      <div class="form-group" id="custom-amount-group" style="display:none;">
+        <label>Enter Amount (₹)</label>
+        <input type="number" id="custom-amount" placeholder="e.g. 5000" min="1">
+      </div>
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" placeholder="Full name">
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="your@email.com">
+      </div>
+      <button class="btn-primary" style="width:100%; text-align:center; font-size:0.9rem; padding:1rem;">
+        Proceed to Donate ✦
+      </button>
+      <p class="donate-note">
+        ⚠️ <strong>Note to admins:</strong> This button should link to your payment gateway (UPI, PayPal, Razorpay, etc.). 
+        Please update with your bank or payment details before publishing.<br><br>
+        For direct bank transfer, please <a href="#contact">contact us</a>.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ACTIVITIES -->
+<section id="activities">
+  <div class="container">
+    <span class="section-label">Present Activities</span>
+    <h2 class="section-title">What we do today, in your grandfather's name</h2>
+    <div class="divider"></div>
+    <p style="max-width: 60ch; color: var(--text-mid); font-size: 1rem; line-height: 1.8; margin-bottom: 1rem;">
+      The family has taken back stewardship of Shanti Prathmik Vidyalaya and Shantikunj Ashram. 
+      We continue Mr. Masih's founding vision: free, dignified education for every child who walks through our doors.
+    </p>
+
+    <div class="activities-grid">
+      <div class="activity-card">
+        <div class="activity-img saffron"></div>
+        <div class="activity-body">
+          <span class="activity-icon">🏫</span>
+          <h4>Primary School Education</h4>
+          <p>Shanti Prathmik Vidyalaya provides free primary schooling to children of rural families in and around Awagarh, Etah District.</p>
+        </div>
+      </div>
+      <div class="activity-card">
+        <div class="activity-img gold"></div>
+        <div class="activity-body">
+          <span class="activity-icon">📖</span>
+          <h4>Tuition &amp; Scholarship Support</h4>
+          <p>We provide tuition assistance and educational materials so that no child is turned away from learning due to financial hardship.</p>
+        </div>
+      </div>
+      <div class="activity-card">
+        <div class="activity-img terracotta"></div>
+        <div class="activity-body">
+          <span class="activity-icon">🩺</span>
+          <h4>Health &amp; Welfare Camps</h4>
+          <p>Free health check-up camps, vaccination drives, and mother-and-child welfare programmes in the surrounding rural areas.</p>
+        </div>
+      </div>
+      <div class="activity-card">
+        <div class="activity-img teal"></div>
+        <div class="activity-body">
+          <span class="activity-icon">👨‍👩‍👧‍👦</span>
+          <h4>Community Awareness</h4>
+          <p>Social awareness drives on health, addiction prevention, consumer rights, and family planning for rural communities.</p>
+        </div>
+      </div>
+      <div class="activity-card">
+        <div class="activity-img"></div>
+        <div class="activity-body">
+          <span class="activity-icon">🎨</span>
+          <h4>Cultural &amp; Sports Programmes</h4>
+          <p>Art exhibitions, street plays, non-formal education, sports competitions, and awards to nurture talent in young people.</p>
+        </div>
+      </div>
+      <div class="activity-card">
+        <div class="activity-img deep"></div>
+        <div class="activity-body">
+          <span class="activity-icon">🌿</span>
+          <h4>Shantikunj Ashram</h4>
+          <p>The Ashram continues to be a centre of peace, learning, and community gathering — exactly as Mr. Masih envisioned it in 1997.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEMORIES -->
+<section id="memories">
+  <div class="container">
+    <span class="section-label">Past Memories</span>
+    <h2 class="section-title">Photographs from our <em>glorious days</em></h2>
+    <div class="divider"></div>
+    <p class="memories-intro">
+      We are gathering photographs from the early days of the school — images inherited from 
+      those who came before us, capturing the spirit and joy of Shanti Prathmik Vidyalaya 
+      in its founding years under Mr. Samuel S. Masih.
+    </p>
+
+    <div class="gallery-grid">
+      <div class="gallery-placeholder" onclick="this.style.borderColor='var(--saffron)'">
+        <div class="gallery-icon">🖼️</div>
+        <p><strong>Featured Photo</strong><br>Add your main school photograph here</p>
+      </div>
+      <div class="gallery-placeholder">
+        <div class="gallery-icon">📷</div>
+        <p>School days photo</p>
+      </div>
+      <div class="gallery-placeholder">
+        <div class="gallery-icon">📷</div>
+        <p>Founder's portrait or event</p>
+      </div>
+      <div class="gallery-placeholder">
+        <div class="gallery-icon">📷</div>
+        <p>Students &amp; teachers</p>
+      </div>
+      <div class="gallery-placeholder">
+        <div class="gallery-icon">📷</div>
+        <p>Shantikunj Ashram</p>
+      </div>
+      <div class="gallery-placeholder">
+        <div class="gallery-icon">📷</div>
+        <p>Community events</p>
+      </div>
+      <div class="gallery-placeholder">
+        <div class="gallery-icon">📷</div>
+        <p>Add more photos</p>
+      </div>
+    </div>
+
+    <div class="memories-note">
+      📌 <strong>For the web team:</strong> Rochelle has a collection of historical photographs 
+      inherited from predecessors of the school. These photo panels are placeholders — 
+      please replace them with actual images of the school, the founder, the ashram, and 
+      community events. Images can also be pulled from the Facebook pages linked above.
+    </div>
+  </div>
+</section>
+
+<!-- ACKNOWLEDGEMENT -->
+<section id="acknowledgement">
+  <div class="ack-inner">
+    <span class="section-label">With Gratitude</span>
+    <h2 class="section-title">Acknowledgement to Agape</h2>
+    <div class="divider"></div>
+    <p class="ack-text">
+      We wish to express our deep and sincere gratitude to <strong>Agape</strong> for their 
+      years of support in sustaining the vision of Shanti Prathmik Vidyalaya. Their 
+      stewardship during a critical period in the school's history ensured that 
+      Mr. Samuel S. Masih's legacy was not lost.
+    </p>
+    <br>
+    <p class="ack-text">
+      The school has now been taken back into the hands of the founding family, and we 
+      carry forward with the same spirit of service, humility, and love for children 
+      that has always defined this place.
+    </p>
+    <br><br>
+    <a href="#need" class="btn-primary" style="display: inline-block;">Help Us Continue This Work</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <span class="section-label">Get in Touch</span>
+    <h2 class="section-title">We'd love to hear from you</h2>
+    <div class="divider"></div>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Shanti Shiksha Samiti</h3>
+        <p>
+          Whether you want to donate, volunteer, partner with us, or simply learn more 
+          about the work we do — please reach out. Every message matters to us.
+        </p>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">📍</div>
+          <div class="contact-detail-text">
+            <strong>Registered Address</strong>
+            Village &amp; Post Awagarh,<br>
+            Tehsil &amp; District Etah,<br>
+            Uttar Pradesh, India
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">🏫</div>
+          <div class="contact-detail-text">
+            <strong>School / Ashram</strong>
+            Shanti Prathmik Vidyalaya<br>
+            Shantikunj Ashram, Awagarh,<br>
+            near Gehrana, Etah District, U.P.
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">📘</div>
+          <div class="contact-detail-text">
+            <strong>Facebook</strong>
+            <a href="https://www.facebook.com/share/1CMVpSWyfV/" target="_blank" style="color: var(--saffron); text-decoration: none;">School Page 1</a>
+            &nbsp;·&nbsp;
+            <a href="https://www.facebook.com/share/1D8t8wyKPv/" target="_blank" style="color: var(--saffron); text-decoration: none;">School Page 2</a>
+          </div>
+        </div>
+
+        <div class="contact-detail" style="margin-top: 1rem; padding: 1rem; background: var(--saffron-pale); border-radius: 4px; border: 1px solid rgba(232,115,26,0.2);">
+          <div>
+            <p style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.65; margin: 0;">
+              ⚠️ <strong>Admin note:</strong> Please add a phone number, email address, 
+              and bank/UPI details for donations before publishing this website.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" placeholder="Full name">
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="your@email.com">
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <select>
+            <option>I'd like to make a donation</option>
+            <option>I'd like to volunteer</option>
+            <option>Partnership / collaboration</option>
+            <option>General enquiry</option>
+            <option>Media / press</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="Tell us how you'd like to help, or ask us anything..."></textarea>
+        </div>
+        <button class="btn-primary" style="width: 100%; text-align: center;">
+          Send Message ✦
+        </button>
+        <p style="font-size: 0.78rem; color: var(--text-muted); margin-top: 0.75rem; line-height: 1.5;">
+          ⚠️ <em>Admin: Connect this form to a backend (Formspree, Netlify Forms, etc.) before going live.</em>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p class="footer-brand">Shanti <span>Shiksha</span> Samiti</p>
+  <p class="footer-tagline">शान्ति प्राथमिक विद्यालय — Awagarh, Uttar Pradesh</p>
+  <ul class="footer-links">
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#founder">Our Founder</a></li>
+    <li><a href="#need">Donate</a></li>
+    <li><a href="#activities">Our Work</a></li>
+    <li><a href="#memories">History</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <p class="footer-copy">
+    Founded in loving memory of <strong style="color:rgba(255,255,255,0.5)">Mr. Samuel S. Masih</strong> (c. 1919 – 2007)<br>
+    Registered Non-Profit Organisation · Uttar Pradesh, India<br><br>
+    <em style="color:rgba(255,255,255,0.18)">Website built with love by the family ✦</em>
+  </p>
+</footer>
+
+<script>
+function selectAmount(btn, val) {
+  document.querySelectorAll('.amount-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  const custom = document.getElementById('custom-amount-group');
+  custom.style.display = val === 'Custom' ? 'block' : 'none';
+}
+
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth' });
+    }
+  });
+});
+</script>
+</body>
+</html>
